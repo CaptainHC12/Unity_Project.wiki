@@ -1,4 +1,5 @@
-This the progress I made.
+I been working on a unity project by learning from the book here is the progress I made.
+
 Before:
 ![Screenshot (241)](https://user-images.githubusercontent.com/96395148/222801556-72370050-bd95-49af-bbf5-a58df008525f.png)
 I made barriers for the map for the player that can hide behind.
